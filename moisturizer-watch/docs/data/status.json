@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-13T13:56:33.355Z",
-  "run_date_ist": "2026-12-13",
+  "generated_at": "2026-12-20T05:45:00.683Z",
+  "run_date_ist": "2026-12-20",
   "run_type": "schedule",
   "is_demo": false,
   "pipeline": "ok",
-  "last_data_update": "2026-12-13T13:56:33.355Z",
-  "last_successful_run": "2026-12-13T13:56:33.355Z",
-  "history_count": 14,
-  "verified_sources": 20,
+  "last_data_update": "2026-12-20T05:45:00.683Z",
+  "last_successful_run": "2026-12-20T05:45:00.683Z",
+  "history_count": 15,
+  "verified_sources": 19,
   "products_reviewed": 33,
   "new_products": 19,
-  "updated_products": 1,
-  "history_file": "history/2026-12-13"
+  "updated_products": 0,
+  "history_file": "history/2026-12-20"
 }

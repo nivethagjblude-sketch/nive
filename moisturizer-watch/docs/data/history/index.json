@@ -1,6 +1,18 @@
 {
-  "generated_at": "2026-12-13T13:56:33.355Z",
+  "generated_at": "2026-12-20T05:45:00.683Z",
   "history": [
+    {
+      "date": "2026-12-20",
+      "file": "history/2026-12-20",
+      "summary": {
+        "products_reviewed": 33,
+        "new_products": 19,
+        "updated_products": 0,
+        "duplicates_skipped": 14,
+        "verified_sources": 19
+      },
+      "is_demo": false
+    },
     {
       "date": "2026-12-13",
       "file": "history/2026-12-13",
