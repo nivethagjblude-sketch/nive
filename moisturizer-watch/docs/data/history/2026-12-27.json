@@ -1,0 +1,401 @@
+{
+  "generated_at": "2026-12-27T06:41:25.497Z",
+  "market": "India",
+  "category": "Face Moisturizer",
+  "is_demo": false,
+  "summary": {
+    "products_reviewed": 31,
+    "new_products": 16,
+    "updated_products": 0,
+    "duplicates_skipped": 15,
+    "verified_sources": 16
+  },
+  "items": [
+    {
+      "product_name": "100% Natural & Vegan brand mCaffeine launches caffeine based face moisturizers - Bold Outline",
+      "brand": "unknown",
+      "product_type": "face_moisturizer",
+      "skin_type": [],
+      "key_ingredients": [],
+      "launch_or_update_date": "2026-04-22T16:27:49.000Z",
+      "india_availability": "unknown",
+      "price_inr": null,
+      "pack_size": "",
+      "short_description": "100% Natural & Vegan brand mCaffeine launches caffeine based face moisturizers &nbsp;&nbsp; Bold Outline",
+      "notable_features": [],
+      "new_or_updated": "new",
+      "sources": [
+        {
+          "name": "Unknown source",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaE5RalVjUF8ySGRBS2xIZjFfcllSeWFPRFdpQmt0YWp5VUlEOEk1UjdYRjl4RmV5cllFT0JwNm01eGlOeE5WU043UkV6akJlU0ZGUTNWUXR6X2UwOTBkdUItcEFRMU1NR1hzTjR6eTNKSVh6ZFdTcG5hVERfUUNTZVZUMFRHRW1EWnpJV09hVy1ySU5HaGUwaERsVk8xdDl5?oc=5",
+          "published_or_checked_date": "2026-04-22T16:27:49.000Z",
+          "source_type": "news_rss"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "product_name": "CeraVe Launches Hydrating HA Water Gel Face Moisturizer with New Patent-Pending Ceramide Booster Technology, Exclusively on Amazon - PR Newswire",
+      "brand": "unknown",
+      "product_type": "ceramide_moisturizer",
+      "skin_type": [],
+      "key_ingredients": [
+        "ceramides"
+      ],
+      "launch_or_update_date": "2026-06-25T07:00:00.000Z",
+      "india_availability": "unknown",
+      "price_inr": null,
+      "pack_size": "",
+      "short_description": "CeraVe Launches Hydrating HA Water Gel Face Moisturizer with New Patent-Pending Ceramide Booster Technology, Exclusively on Amazon &nbsp;&nbsp; PR Newswire",
+      "notable_features": [
+        "ceramides"
+      ],
+      "new_or_updated": "new",
+      "sources": [
+        {
+          "name": "Unknown source",
+          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPRmcwQUxRYTRJSXZtdkpWelFpTThOSUY4YXd6RmxocUdtUllHdm5FSThxV2Z1YU9PSzRJTkN6SVhzamhkUHRMdm9UVUhmYzJJNjNLcXhOc29TcGRwN0hrTXg0dS1ESGo5cXQyNl85dllyMVNZOThERnNWQmpRcm9oWkotcmgwLUZUTHh3dkhCejdlQ0Y4WFR6QkRqTDdRU0x3UXNDVkxSOGpCUnNHbkdNa1RUa2NSME5RblZ0ZTZmSFpSOFoxU3Z5VTctZWtKNkpfS0tEbUlQS1J3aF9WZEFoVzJYbHZsV2I2UXpWM04wVTZHRTZMZFl0NzB6anlYZFVxNlpwQjlES1BNODhqeDNRZjV1cw?oc=5",
+          "published_or_checked_date": "2026-06-25T07:00:00.000Z",
+          "source_type": "news_rss"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "product_name": "Lacto Calamine unveils new Light Gel Moisturization range - Adgully",
+      "brand": "unknown",
+      "product_type": "gel_moisturizer",
+      "skin_type": [],
+      "key_ingredients": [],
+      "launch_or_update_date": "2026-09-02T07:00:00.000Z",
+      "india_availability": "unknown",
+      "price_inr": null,
+      "pack_size": "",
+      "short_description": "Lacto Calamine unveils new Light Gel Moisturization range &nbsp;&nbsp; Adgully",
+      "notable_features": [],
+      "new_or_updated": "new",
+      "sources": [
+        {
+          "name": "Unknown source",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQy1IT0RUZGd0aE4xU1loMXotU2diLXBaaF9ETnNpeGhTbENidFIwZ2YxczJMY2prSWFJa3h2OV83RVppcXBJOVNMUFV3RVF2SFdOaHNBYU5RbXlzY2cwNkYtYlV5bTFBTWdiWlIwQzhya2ZMV3JZUTBrbm0tNUxlZUo1d01saGtxc2c2WFNrdFR1UDl0WXF3?oc=5",
+          "published_or_checked_date": "2026-09-02T07:00:00.000Z",
+          "source_type": "news_rss"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "product_name": "Alkem Laboratories launches Olesoft Trucera moisturising lotion to strengthen skin barrier - Express Pharma",
+      "brand": "unknown",
+      "product_type": "barrier_moisturizer",
+      "skin_type": [],
+      "key_ingredients": [],
+      "launch_or_update_date": "2025-08-19T07:00:00.000Z",
+      "india_availability": "unknown",
+      "price_inr": null,
+      "pack_size": "",
+      "short_description": "Alkem Laboratories launches Olesoft Trucera moisturising lotion to strengthen skin barrier &nbsp;&nbsp; Express Pharma",
+      "notable_features": [],
+      "new_or_updated": "new",
+      "sources": [
+        {
+          "name": "Unknown source",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYV8zVGpSc0pJdGQ5RGdORGJBZTVKWTFrWkJ0SEZLcFc3aUxxWHNlUWtSS0JxWUxvRE0tcnJRLUcyMUNHYl9SUEwxTUZyT3pvZ0ZUOWgyY0hoMHJSVWZTc3RuQWVBTUwyM2xHVWhSRzNrSzRuUkhXbnQxb2Z5WVVlZzE4bGV0UU1NVHZjcUhBcTU4V0I0YjhVQnhMZWtqTzNGSHdhYmxjckpXNk1wWWJOWS02TXVCOUhtSUNreA?oc=5",
+          "published_or_checked_date": "2025-08-19T07:00:00.000Z",
+          "source_type": "news_rss"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "product_name": "Alkem launches ceramide-boosting moisturizing lotion for skin barrier repair - Indian Pharma Post",
+      "brand": "unknown",
+      "product_type": "ceramide_moisturizer",
+      "skin_type": [],
+      "key_ingredients": [
+        "ceramides"
+      ],
+      "launch_or_update_date": "2025-08-19T07:00:00.000Z",
+      "india_availability": "unknown",
+      "price_inr": null,
+      "pack_size": "",
+      "short_description": "Alkem launches ceramide-boosting moisturizing lotion for skin barrier repair &nbsp;&nbsp; Indian Pharma Post",
+      "notable_features": [
+        "ceramides"
+      ],
+      "new_or_updated": "new",
+      "sources": [
+        {
+          "name": "Unknown source",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaUI3eDhfRE82T3MyRDV5ankwbUdkSTROVktOVGFCY1hLd01mRWJxb0M4SDl6RVhFZTNuSml6YmhGNmhrdS1SaE1DV2tXSXlOdHI3Y042OEJIaTU1eDgtZk1MUHpDVmo1N1g2Uk5QbEJRTzhoSnZ0aW05ZWtUWUF6UUtmOW9mTFBUblFyTzVyUGNJbDhueVlJZ2trdmFIQTZiOVZBQjg5RklzZ2dGSk1waUFFM2pDZ3dwRjdwYtIBwwFBVV95cUxQMVFVM3BoczZwNGR3UWhoVlhJbHJSRGRqNzlvQV94WkVQejMxbWRfc1ZPeW5rdFh1RVZmNEdJWU5BR0ZHUExRT2ZoZUJ1TVlpQS0xZ3RManJ5eVRJdXRmZ0VmZ1JzM1MzVlBmVmxRaTVjTE5aVEpESU93YnhJc3VQeXdLLUphOFpkTzQ5a19scUNhWjNuZ01xUUQtc3F3QVcwVkZRNjljSmZOTWkxcjBCM2dVdzIwZE1BT3pFRGdBZllSVG8?oc=5",
+          "published_or_checked_date": "2025-08-19T07:00:00.000Z",
+          "source_type": "news_rss"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "product_name": "e’clat Superior Announces the Launch of Clinically Proven Glutathione Face Cream: The Ultimate Brightening Complex - ThePrint",
+      "brand": "unknown",
+      "product_type": "cream_moisturizer",
+      "skin_type": [
+        "all"
+      ],
+      "key_ingredients": [],
+      "launch_or_update_date": "2024-03-01T08:00:00.000Z",
+      "india_availability": "unknown",
+      "price_inr": null,
+      "pack_size": "",
+      "short_description": "e’clat Superior Announces the Launch of Clinically Proven Glutathione Face Cream: The Ultimate Brightening Complex &nbsp;&nbsp; ThePrint",
+      "notable_features": [],
+      "new_or_updated": "new",
+      "sources": [
+        {
+          "name": "Unknown source",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNGM1dDRBTWxqWnJPNUpQX29BX0hWWDJKZFlmeF9iQWhmNXp6aXpCbUc1TlhGV1BBazIwazVBRzFSRW5aQ2hXOU9LcnRhTW4wT1IzVWxYYkpld01rNHRWbGZzb011dXR6TWNwM0F0ZDFQbEV3NEtXYTZTZk1zQlNWR0RIeHhIVzBsaVN2bmtJWlVZZDd0T0U2SGpTa2xzczltSW14MWgzdGEwdEVRQTBRUjdycWRHRzg3bEdXWC0xcTV4MUNLMC02dzFCNlBFcGxDOVJxREwtbXlJdG5ERzlSSl9tVWQwNnJlMnBkUnRWMXdZd9IB9wFBVV95cUxPRTVuSWR2UE03a195R05qVFd1T2tVdGl2akJ0eU9vejJpeGFnQml5aEZQWlk1Um1jX2V2dW14V0tkLVAwZDdnbVdhcEJBcm5aUVA2em5SQmZJNzRmXzVWaGFvYUNTTjZUX0RaRFhRbGlGV1EyY0hYc0VEbjFCWTlUZzg1SUtzRVJoNjdUdzd5Uk9fejExbzQ5aEtwam9RdFVVS2Y2aklxVmZMVUFVc0dxMGIyZWdJWDhFVmlXdVpnRU5rdUF2UnZTQWYtS0dwelVBSGZPZTNaQnBxLWt4YUltTnFPczlZWW9kbll1bzBFS1BHQ3k2SExv?oc=5",
+          "published_or_checked_date": "2024-03-01T08:00:00.000Z",
+          "source_type": "news_rss"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "product_name": "Best Moisturizers For Men In India (2026): Our Top Picks For Every Skin Type & Budget - Esquire India",
+      "brand": "unknown",
+      "product_type": "face_moisturizer",
+      "skin_type": [],
+      "key_ingredients": [],
+      "launch_or_update_date": "2026-09-29T07:00:00.000Z",
+      "india_availability": "reported",
+      "price_inr": null,
+      "pack_size": "",
+      "short_description": "Best Moisturizers For Men In India (2026): Our Top Picks For Every Skin Type & Budget &nbsp;&nbsp; Esquire India",
+      "notable_features": [],
+      "new_or_updated": "new",
+      "sources": [
+        {
+          "name": "Unknown source",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORXZ6c0E1Si1laG43Q3NMa1E2OWhQYUVpUm9Dc2toUUVmVExIZVdCUlQzNWpaOTk2NG50dVVPeTFPNW5OWGFrY0tVVjlrb3Z1NXRSMndCUkk2SzhOM2tHREt4NEdmV1diN1Z6Z1dmQmVYX3V3WC1BYzY1R3czQ0JqeHZ5VEdiLWZQRlhOVC03MUUzLW9OUFp2M1JOc09uNEpjWW1yWDhiSk5rMzJuOWlJSE5qbmNRUGMxU2Rtd3JmU1c0MkVmR3lqM1ZB0gHXAUFVX3lxTE9hc3ZBY2JkRTk3Q3lMaHpUYkNwbUJ3dVdWalh4V2QtZzE4dDFYVlBjSlNPeV9uYXFyMUpaYk9UUEMyZjlUc2tvSXBjVUd4TGFvY0xQTVRoRmtsQWhWaGNyWDZvTmh3QXpWN1NSbUppYTBuYVZOVS1RUVJUVGZwSWpndHd3MHZuaC1kaWduSW1INTU2a2dCSFA0NC1JYWpWcmE1V0JPT0V3TVFxN2JFbmxhYXhuSjdKd3VVQm5kbG1KNkNieVd1SnRwWnRiYkl5NEZULTM1cDM0?oc=5",
+          "published_or_checked_date": "2026-09-29T07:00:00.000Z",
+          "source_type": "news_rss"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "product_name": "ELLE Exclusive: I Tried The CeraVe HA Water Gel That Might Replace Your Moisturiser - ELLE India",
+      "brand": "unknown",
+      "product_type": "gel_moisturizer",
+      "skin_type": [],
+      "key_ingredients": [],
+      "launch_or_update_date": "2026-04-21T07:00:00.000Z",
+      "india_availability": "reported",
+      "price_inr": null,
+      "pack_size": "",
+      "short_description": "ELLE Exclusive: I Tried The CeraVe HA Water Gel That Might Replace Your Moisturiser &nbsp;&nbsp; ELLE India",
+      "notable_features": [],
+      "new_or_updated": "new",
+      "sources": [
+        {
+          "name": "Unknown source",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMkdyTExuTFFJanBvVTNGaXR6UDViUm9LOGRNTXlOMENRVUZiZTRQUTNaVDl3RXBlQm5mRlQxQkVRSzVDRmNrU2RudHBRbHM0aGszR1UyVzVNOHhHNUJCVDdVVWxXUnhCNWdjdlFtVTJjX1hUWmZNUWJRc2JMSmJqb3FFQ00wSnc2d2I1X1FsWTYxM2s?oc=5",
+          "published_or_checked_date": "2026-04-21T07:00:00.000Z",
+          "source_type": "news_rss"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "product_name": "7 made-in-India moisturisers for men worth adding to your routine - GQ India",
+      "brand": "unknown",
+      "product_type": "face_moisturizer",
+      "skin_type": [],
+      "key_ingredients": [],
+      "launch_or_update_date": "2026-05-27T07:00:00.000Z",
+      "india_availability": "reported",
+      "price_inr": null,
+      "pack_size": "",
+      "short_description": "7 made-in-India moisturisers for men worth adding to your routine &nbsp;&nbsp; GQ India",
+      "notable_features": [],
+      "new_or_updated": "new",
+      "sources": [
+        {
+          "name": "Unknown source",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTkpPRXdxVWo1cVY2bmZYLVVXdW5NMGxESFFaLUZvVklvc3BqcGhzT0w1Ym96Uy1nVmJNSERPMVZfT2hBNmstYVRFb2R2RGZYbE1HRzgtT3UwWXZZbk8tZXZUWUR1RldWOGk3SzhMRmFFdWpFdF9VRkFURkEzNUpVMU5FamplSk1jN3VEOG1ucnhuT0laZnpfTzVKclJmUQ?oc=5",
+          "published_or_checked_date": "2026-05-27T07:00:00.000Z",
+          "source_type": "news_rss"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "product_name": "Dot & Key Launches Evolved Barrier Repair Moisturizer Formulation - TheWire.in",
+      "brand": "unknown",
+      "product_type": "barrier_moisturizer",
+      "skin_type": [],
+      "key_ingredients": [],
+      "launch_or_update_date": "2026-10-26T07:00:00.000Z",
+      "india_availability": "unknown",
+      "price_inr": null,
+      "pack_size": "",
+      "short_description": "Dot & Key Launches Evolved Barrier Repair Moisturizer Formulation &nbsp;&nbsp; TheWire.in",
+      "notable_features": [],
+      "new_or_updated": "new",
+      "sources": [
+        {
+          "name": "Unknown source",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ05odDM3YjBzcE45SUtVX25UY3plVU4tanJHb21YWDhPX0tNd0JIZnZKa2lmV3VleTFYdUprYnBGRHNseE1pQ1NpRGdUTUNKdVJHRzFqX0ppN0ZYTGQ5RzJua1hmc2hHdE5FYjNuanN6ejFzSUdweTNCM1lOaDJxaURmLWl2R2pKOVk3RUxnLURzSmtJSF9Nb3JGN3puSDhnZV93V9IBqgFBVV95cUxObG16TW0yaHdmWkRzczFubDEzMHlPZHRtR0tOX0xXMEdfeWZWMjBXaHk3OVFmS1dUNktTM1ZETmdGWTYxSWg0c1ZGSE43dEN6UzdXLWdveDdmU3lTR1hKWFFRSDdzdnFQT1ZHX2pMZ3BUWUU0UDZkMy02aExSLU1wZzhicE51Zm1qdC1Rd25pWlBlXzMyZF9Sdk5zOG81VldSVkZGcm1kTWxUQQ?oc=5",
+          "published_or_checked_date": "2026-10-26T07:00:00.000Z",
+          "source_type": "news_rss"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "product_name": "Dot & Key Expands Moisturiser Range With New Dragon Fruit Bounce Jelly Moisturiser - IFAB MEDIA",
+      "brand": "unknown",
+      "product_type": "face_moisturizer",
+      "skin_type": [],
+      "key_ingredients": [],
+      "launch_or_update_date": "2026-09-16T05:48:29.000Z",
+      "india_availability": "unknown",
+      "price_inr": null,
+      "pack_size": "",
+      "short_description": "Dot & Key Expands Moisturiser Range With New Dragon Fruit Bounce Jelly Moisturiser &nbsp;&nbsp; IFAB MEDIA",
+      "notable_features": [],
+      "new_or_updated": "new",
+      "sources": [
+        {
+          "name": "Unknown source",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1MZEpQZU1sbzMzcFdNeUlqbU1MNzc4eDJiTENnS2VWd1ZfZU5aRFNEaDdkR1Q5UEhQY1p2aDluY2ozWHNDLTM4dWZwVlFrRjl0YUZyTXFVbHRUcjRHVi14cExQUHFhQQ?oc=5",
+          "published_or_checked_date": "2026-09-16T05:48:29.000Z",
+          "source_type": "news_rss"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "product_name": "8 best dermatologist-recommended moisturisers for combination skin in India (2026) - Healthshots",
+      "brand": "unknown",
+      "product_type": "face_moisturizer",
+      "skin_type": [
+        "combination"
+      ],
+      "key_ingredients": [],
+      "launch_or_update_date": "2026-05-08T07:00:00.000Z",
+      "india_availability": "reported",
+      "price_inr": null,
+      "pack_size": "",
+      "short_description": "8 best dermatologist-recommended moisturisers for combination skin in India (2026) &nbsp;&nbsp; Healthshots",
+      "notable_features": [],
+      "new_or_updated": "new",
+      "sources": [
+        {
+          "name": "Unknown source",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeEVVcWt4clY3a1MxWUNpRWxaMVg5cWxHekNyaTMxNDlkbVUzc0dVbDZDRF9xNDlsUWhOWF9DTllaekZXUGNLaWlocmNrT2xLcWdlazFyZjJ2QWc2QkNLRnVjMlNYejRBTHJlOF8wSFh3NF8wemhxM2RCTE55LXVmVmRkUUJOcXJnRUptNmlvejdLamsxWVHSAZoBQVVfeXFMTm9rVWtLLUNFOUlqY2YtV3JQQ1p5My11dnF2VE90THJrYmd1ZTV3dXE1NjBhUHFFenBfRHc4RlpLWU1kdmNKWk5VQ2FoVmhzWnNkQk5PandYZnhZRllSc1pkMmZvSUVOZnNhM29KMXJrSldEdFBSQWZrb2ZqX3NlT2ZYNm1Bek5ZcktrTmhCLXBzSUtfVXVkaXdWQQ?oc=5",
+          "published_or_checked_date": "2026-05-08T07:00:00.000Z",
+          "source_type": "news_rss"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "product_name": "Oil-Free Moisturizer for Oily Skin in India - Livemint",
+      "brand": "unknown",
+      "product_type": "face_moisturizer",
+      "skin_type": [
+        "oily"
+      ],
+      "key_ingredients": [],
+      "launch_or_update_date": "2026-12-22T05:54:25.000Z",
+      "india_availability": "reported",
+      "price_inr": null,
+      "pack_size": "",
+      "short_description": "Oil-Free Moisturizer for Oily Skin in India &nbsp;&nbsp; Livemint",
+      "notable_features": [],
+      "new_or_updated": "new",
+      "sources": [
+        {
+          "name": "Unknown source",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbHdzYzBvbHBiQ3M3MWkwWlpxaFV3TTBSWmZsSEw5a2Zib01KUTgtUGUxWGRUYk1CdTFmaG0tcDcwSFFoWkdxb2FzY3pDR1AzcjlxVlhVVGpzVnp4amEtVVcxOVZkVFd4QUdJQlZMelhmR3doZkdKSXc0S21pN0JubUc4UnI5OVNhNjNjSm5jRGxVd1p3cGZlQg?oc=5",
+          "published_or_checked_date": "2026-12-22T05:54:25.000Z",
+          "source_type": "news_rss"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "product_name": "17 best moisturisers for oily skin to survive the monsoon - Vogue India",
+      "brand": "unknown",
+      "product_type": "face_moisturizer",
+      "skin_type": [
+        "oily"
+      ],
+      "key_ingredients": [],
+      "launch_or_update_date": "2025-06-17T07:00:00.000Z",
+      "india_availability": "reported",
+      "price_inr": null,
+      "pack_size": "",
+      "short_description": "17 best moisturisers for oily skin to survive the monsoon &nbsp;&nbsp; Vogue India",
+      "notable_features": [],
+      "new_or_updated": "new",
+      "sources": [
+        {
+          "name": "Unknown source",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wb3JlSkxxam5yUVc1cEd4OWt1QWJleERyLW5YS0dzT3BrOXVEME9wMzFBaFJQTm1pQVNJaFptaHlJTzJXX1hVeTVQdWt4OHpMNU1EVGZfY2l3MEVhSVlmMlI3bHhuakR2UGRPbQ?oc=5",
+          "published_or_checked_date": "2025-06-17T07:00:00.000Z",
+          "source_type": "news_rss"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "product_name": "7 Best Moisturisers For Oily Skin In India In 2025 - Herzindagi",
+      "brand": "unknown",
+      "product_type": "face_moisturizer",
+      "skin_type": [
+        "oily"
+      ],
+      "key_ingredients": [],
+      "launch_or_update_date": "2025-10-01T07:00:00.000Z",
+      "india_availability": "reported",
+      "price_inr": null,
+      "pack_size": "",
+      "short_description": "7 Best Moisturisers For Oily Skin In India In 2025 &nbsp;&nbsp; Herzindagi",
+      "notable_features": [],
+      "new_or_updated": "new",
+      "sources": [
+        {
+          "name": "Unknown source",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMHJtRWF1aTJlQW5ZN0NXNWVGNjlVWV9oOFVRSXFkdjA5Wm9FZ25sdnkyRFZMY0JXNEFJNUdnSG1TTTZJX2ZCbGJaTFNUUm1aMDlZeXlYOUFGdi1PTHF5MUJOdFJ4Znl2N2RTUXFTMEdORlduN3NKZVp2QS01UHdaOU1kT1hpX0tibVkxMnZVZkFQNHRI?oc=5",
+          "published_or_checked_date": "2025-10-01T07:00:00.000Z",
+          "source_type": "news_rss"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "product_name": "7 Best Moisturisers For Acne-Prone Skin In India - Herzindagi",
+      "brand": "unknown",
+      "product_type": "face_moisturizer",
+      "skin_type": [],
+      "key_ingredients": [],
+      "launch_or_update_date": "2025-09-11T07:00:00.000Z",
+      "india_availability": "reported",
+      "price_inr": null,
+      "pack_size": "",
+      "short_description": "7 Best Moisturisers For Acne-Prone Skin In India &nbsp;&nbsp; Herzindagi",
+      "notable_features": [],
+      "new_or_updated": "new",
+      "sources": [
+        {
+          "name": "Unknown source",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbnZ6d2dGWjhPazlxZkF5bG05VnFCX0VEOXVkbHl2Sk5Xd0R3ZG0yeTZCNmcxUlJyc1NhYnhPN21fLXo1NEpsQy05UjlmMHlCWVRsN2pmZndEVGp4V1lZZlpKMjFRRzNnVkRjZTg5aFdic3kxcDBtdHNVeExLY3hscGVwUzhFY2R3VXpSSVNfV0VFckVMRGp0SmV5OA?oc=5",
+          "published_or_checked_date": "2025-09-11T07:00:00.000Z",
+          "source_type": "news_rss"
+        }
+      ],
+      "confidence": "low"
+    }
+  ]
+}
